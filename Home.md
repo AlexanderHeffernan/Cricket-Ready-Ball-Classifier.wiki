@@ -8,11 +8,6 @@ The front-end is built with Vue.js and provides an intuitive interface for both 
 Below you'll find documentation covering the architecture, user experience, development guidelines, and more to help you understand, use, and contribute to the project.
 ## Table of Contents
 
-### [Back-End](Back-End)
-
-- [Training Route](Back-End_-_Training_Route)
-- [Nn-Classifier](Back-End_-_Nn-Classifier)
-
 ### [Front-End](Front-End)
 
 - [Environment Variables](Front-End_-_Environment_Variables)
