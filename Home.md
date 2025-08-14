@@ -29,3 +29,11 @@ Below you'll find documentation covering the architecture, user experience, deve
 - [Component Reference](GUI_-_Component_Reference)
 - [Architecture](GUI_-_Architecture)
 
+### [NN-Classifier](NN-Classifier)
+
+- [Architecture](NN-Classifier_-_Architecture)
+- [Environment](NN-Classifier_-_Environment)
+- [Training](NN-Classifier_-_Training)
+- [Prediction](NN-Classifier_-_Prediction)
+- [Data](NN-Classifier_-_Data)
+
