@@ -3,38 +3,6 @@
 The back-end powers the Cricket-Ready Ball Classifier web application, providing a secure API for image prediction and training data collection. It is built in Rust for performance and reliability, and leverages a Python neural network for image classification. The back-end is designed to run on a Raspberry Pi or similar Linux device.
 
 
-## Directory Structure
-
-- `src/`: Rust API source code
-- `nn-classifier/`: Python neural network scripts and models
-- `training_data/`: Collected images for future training
-- `bin/`: Compiled back-end binary
-- `backend.log`: Request and error logs (with NZ timestamps)
-- `install-cricket-ready-backend.sh`: Automated install and setup script
-- `uninstall-cricket-ready-backend.sh`: Automated uninstall script
-
-
-### `/train` (POST)
-
-**Purpose:**
-Collects labeled images for future model training.
-
-**Request:**
-- Multipart form-data
-- Fields:`image` (image file), `label` (string: "match-ready" or "not-match-ready")
-
-**Response:**
-- JSON: `{ "status": "success", "filename": "...", "label": "...", "request_id": ... }`
-
-
-## Model Execution
-
-- The Rust back-end saves uploaded images to a temporary file.
-- It calls the Python script `nn-classifier/predict.py` via subprocess.
-- The Python script loads an ensemble of PyTorch models and returns a prediction and confidence score.
-- Output is parsed and returned as JSON.
-
-
 ## Installation & Deployment
 
 1. **Run the install script:**

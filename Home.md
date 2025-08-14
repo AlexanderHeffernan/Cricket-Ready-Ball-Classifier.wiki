@@ -8,6 +8,13 @@ The front-end is built with Vue.js and provides an intuitive interface for both 
 Below you'll find documentation covering the architecture, user experience, development guidelines, and more to help you understand, use, and contribute to the project.
 ## Table of Contents
 
+### [Back-End](Back-End)
+
+- [Logging](Back-End_-_Logging)
+- [Architecture](Back-End_-_Architecture)
+- [Security](Back-End_-_Security)
+- [API Reference](Back-End_-_API_Reference)
+
 ### [Front-End](Front-End)
 
 - [Development Phases](Front-End_-_Development_Phases)
